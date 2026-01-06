@@ -155,3 +155,83 @@ num % sum ==0  harshard number
 18 % 9 ==0 
 
 */
+
+// nested loop  : 
+
+// twin  : 
+/*
+#include <iostream>
+using namespace std;
+int  main()
+{
+    int start,end ,i,j,sum,mul;
+    cout<<"enter start :";
+    cin>>start;
+    cout<<"enter end :";
+    cin>>end;
+
+    for(i=start; i<=end; i++) // 124  1000
+    {
+        int temp = i; // temp '=123
+        sum =0; 
+        mul=1 ;  
+        while (temp > 0) // 123 > 0 
+        {
+            int  r= temp %10 ; // r=3 
+            sum =sum +r;
+            mul = mul *r; 
+            temp   = temp /10 ;     
+        }
+        if (sum ==mul)
+        {
+            cout<<i<<endl; 
+        }
+    }
+    return 0; 
+}
+*/
+
+/*
+
+1.         2.           3. 
+*           * * * * *   1 2 3 4 5
+* *         * * * *     2 3 4 5
+* * *       * * *       3 4 5
+* * * *     * *         4 5
+* * * * *   *           5 
+*/
+// 1: 
+
+// #include <iostream>
+// using namespace std;
+// int main()
+// {
+//     int i,j; 
+//     for(i=0; i<=5; i++)
+//     {
+//         for(j=0; j<=i; j++)
+//         {
+//             cout<<"* ";
+//         }
+//         cout<<endl;
+//     }
+//     return 0; 
+// }
+
+//2 : 
+#include <iostream>
+using namespace std;
+int main()
+{
+    int i,j; 
+    for(i=0; i<=5; i++)
+    {
+        for(j=5; j>=i; j--)
+        {
+            cout<<"* ";
+        }
+        cout<<endl;
+    }
+    return 0; 
+}
+
