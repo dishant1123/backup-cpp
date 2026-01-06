@@ -218,7 +218,8 @@ int  main()
 //     return 0; 
 // }
 
-//2 : 
+//2 :
+/* 
 #include <iostream>
 using namespace std;
 int main()
@@ -234,4 +235,56 @@ int main()
     }
     return 0; 
 }
+*/ 
+/*
+4.          5.           6.         7. 
+* * * * *   * * * * *          *        * 
+  * * * *    * * * *         * *       * * 
+    * * *     * * *        * * *      * * *
+      * *      * *       * * * *     * * * * 
+        *       *      * * * * *    * * * * * 
+*/
 
+//4 ,5  : 
+/*
+#include <iostream>
+using namespace std;
+int main()
+{
+    int i,j,k; 
+    for(i=1; i<=5; i++) // 1 1 <5 
+    {
+        for(k=1; k<i; k++) // 1 1 <1 
+        {
+            cout<<" "; 
+        }
+        for(j=5; j>=i; j--)
+        {
+            cout<<"* ";
+        }
+        cout<<endl;
+    }
+    return 0; 
+}
+*/
+
+// 5,6 : 
+#include <iostream>
+using namespace std;
+int main()
+{
+    int i,j; 
+    for(i=1; i<=5; i++)
+    {
+        for(int k=5; k>i; k--)
+        {
+            cout<<" ";
+        }
+        for(j=1; j<=i; j++)
+        {
+            cout<<"* ";
+        }
+        cout<<endl;
+    }
+    return 0; 
+}
