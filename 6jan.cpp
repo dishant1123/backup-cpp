@@ -124,3 +124,34 @@ each digit  mul =1*2*3 =6
 
 if sum==mul  ==> twin 
 */
+// diasarium  : 
+/*
+175 :  
+
+1 *1 =1   7*7 =49  5*5*5 =125 
+sum = 1+49 +125 =175 
+
+first digit =num/100  =175 /100  =1 
+second digit= (num /10) %10     =7  
+last digit = num %10 =175 %10 =5  
+
+sum = pow(first digit,1) + pow(second digit,2 ) + pow(last digit,3)
+
+1234 : 
+
+first = num /1000 =1 
+sec = (num /100) %10 = 2   
+third =(num /10) %10 =3    1234 /10 = 123 %10 =3   
+fourth = num %10 =4
+*/
+
+/*
+harshard number  : 
+
+18 : 
+each digit sum = 1+8 =9 
+
+num % sum ==0  harshard number
+18 % 9 ==0 
+
+*/
