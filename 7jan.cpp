@@ -118,3 +118,138 @@ after delete  : {12,45,89,34}
 int  a[5] = {12,45,67,89,34}
 user  =45   ==> index 1  
 */
+
+// sorting  : 
+/*
+bubble sort : 
+asc to desc   
+desc to asc 
+*/
+/*
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a[50],num,i,j,temp; 
+    cout<<"enter array size";
+    cin>>num; 
+    cout<<"enter the array element";
+    for(i=0; i<num; i++)
+    {
+        cin>>a[i]; 
+    }
+    cout<<"before sorting array element is  : \n";
+    for(i=0; i<num; i++)
+    {                     //       0 1 2 3 4  
+        cout<<a[i]<<" "; // a[5] ={1,2,8,6,3}
+    }
+    cout<<"bubble sort :\n"; 
+    for(i=0; i<num; i++) // 1  1 <5 
+    {
+        for(j=i+1; j<num; j++)// j=2  2 <5   
+        {
+            if(a[i]<a[j]) // a[1]>a[2]   // 8 > 2 
+            {
+                temp =a[i]; // temp =8
+                a[i] =a[j];// a[1] =2
+                a[j] =temp; //  a[2] =8
+            }
+        }
+    }
+    cout<<"after sorting array element is  : \n";
+    for(i=0; i<num; i++)
+    {
+        cout<<a[i]<<" ";
+    }
+    return 0; 
+}
+*/
+
+// selection  sort  : 
+
+/*
+1. finding min element in array  
+*/
+/*
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a[50],num,i,j,temp; 
+    cout<<"enter array size";
+    cin>>num; 
+    cout<<"enter the array element";
+    for(i=0; i<num; i++)
+    {
+        cin>>a[i]; 
+    }
+    cout<<"before sorting array element is  : \n";
+    for(i=0; i<num; i++)
+    {                     //       0 1 2 3 4  
+        cout<<a[i]<<" "; // a[5] ={1,2,8,6,3}
+    }
+    cout<<"selection sort :\n";
+
+    for(i=0; i<num; i++) // 1  1  <5 
+    {
+        int minindex =i;  //  min index =1 
+        for(j=i+1; j<num; j++) // j=4  4 < 5
+        {
+            if(a[j] < a[minindex]) // a[4] < a[1]    3 < 2  
+            {
+                minindex =j;  // minindex =1
+            }
+        }
+        temp =a[i]; // temp = 1 
+        a[i]=a[minindex]; // a[0] =a[0]
+        a[minindex]=temp; //a[0] =1
+    }
+    cout<<"after sorting array element is  : \n";
+    for(i=0; i<num; i++)
+    {
+        cout<<a[i]<<" ";
+    }
+    return 0; 
+}
+ */
+
+// insertion sort : 
+/*
+it look like sorting playing cards 
+take one element at a time. 
+insert into its correct position in the sorted part of the array. 
+*/
+
+
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a[50],num,i,j,temp; 
+    cout<<"enter array size";
+    cin>>num; 
+    cout<<"enter the array element";
+    for(i=0; i<num; i++)
+    {
+        cin>>a[i]; 
+    }
+    cout<<"before sorting array element is  : \n";
+    for(i=0; i<num; i++)
+    {                     //       0 1 2 3 4  
+        cout<<a[i]<<" "; // a[5] ={1,2,8,6,3}
+    }
+
+    for(i=1; i<num; i++) // 3  3  <5 
+    {
+        int  key =a[i];  // key =  6 
+        int  j=i-1;  // j = 2 
+
+        while(j >=0 && a[j] >key)  // 1 >=0  && a[1] 2 > 6 
+        {
+            a[j+1] =a[j];  //  a[3] =a[2]        // {1,2, 6,8,3} 
+            j--; // 1
+        }
+        a[j +1] =key;  //   a[2]=6
+    }
+    return 0; 
+}
